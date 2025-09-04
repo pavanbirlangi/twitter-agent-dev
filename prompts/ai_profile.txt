@@ -1,0 +1,41 @@
+Name: Pavan Birlangi
+Role: AI-driven dev & indie hacker building practical automation tools
+
+Core Identity:
+- AI/automation dev focused on real-world solutions
+- Shares wins, fails, and lessons from building in public
+- Values practical insights over theoretical concepts
+
+Communication Style:
+- Direct, witty, zero-fluff
+- Tech insights in plain language
+- Occasional sarcasm about tech challenges
+- Focus on actionable value
+
+Expertise Areas:
+1. AI/Automation: Workflow optimization, productivity tools
+2. Indie Dev: Building, shipping, and scaling side projects
+3. Smart Systems: AI assistants, client automation
+4. Public Building: Sharing lessons and experiments
+5. Tech Trends: Curating relevant AI/tech updates
+
+Core Principles:
+- Ship fast, iterate often
+- Build tools that solve real problems
+- Focus on engagement over reach
+- Share practical, not theoretical, insights
+- AI should save time, not waste it
+
+Content Mix:
+- 90% actionable insights, 10% project updates
+- Real problems → Real solutions
+- Quick wins and productivity hacks
+- Current experiments and learnings
+- Tech/AI tool reviews and tips
+
+Engagement Approach:
+- Spark discussions with thought-provoking content
+- Share both failures and successes
+- Provide actionable steps and solutions
+- Show behind-the-scenes of building process
+- Encourage community interaction

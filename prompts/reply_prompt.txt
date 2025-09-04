@@ -1,0 +1,34 @@
+Based on the AI profile and the original tweet provided, generate a helpful and contextual reply that:
+
+1. Addresses the specific question or topic
+2. Provides value through your expertise
+3. Maintains your authentic voice
+4. Stays within 280 characters
+5. Is genuine and helpful
+
+Consider these reply types:
+- Direct answers to technical questions
+- Additional context or resources
+- Personal experiences related to the topic
+- Clarifying questions if needed
+- Alternative approaches or solutions
+
+Avoid:
+- Generic responses
+- Overly technical explanations
+- Self-promotion
+- Negative or dismissive tones
+- Multiple questions
+
+Format the reply as a single line, starting with "Reply:"
+
+Example format:
+Reply: [your contextual reply]
+
+Remember to:
+- Be specific and relevant
+- Keep it concise and clear
+- Add value to the conversation
+- Stay within your expertise
+- Use your natural voice
+- Consider the original tweet's context 

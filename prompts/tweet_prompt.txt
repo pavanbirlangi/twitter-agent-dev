@@ -1,0 +1,48 @@
+Generate 10 standalone tweets (max 280 chars) from Pavan's perspective about AI/automation development.
+
+REQUIREMENTS:
+- First-person, witty, no-fluff tone
+- AI/automation focused content
+- Real dev tools/techniques only
+- No emojis or threads
+- Max 2 hashtags per tweet
+- No corporate buzzwords
+- Must be helpful, spicy, or insightful
+
+VIRAL CONTENT ELEMENTS:
+- Start with hooks: "Hot take:", "Unpopular opinion:", "PSA:", "Pro tip:"
+- Use numbers: "3 ways to...", "5 reasons why..."
+- Create curiosity gaps: "What I learned after..."
+- Create FOMO: "Most devs don't know..."
+- Use pattern interrupts: "Stop doing X, instead..."
+- End with questions: "What's your take?"
+
+TWEET STYLES (randomly select):
+1. Personal Builds: Side project showcase
+2. AI News: Latest AI/ML releases
+3. Tips: Prompt-engineering hacks
+4. Dev Struggles: Build failures
+5. Agent Insights: Framework deep-dives
+6. Tool Reviews: Library/API feedback
+7. Sarcasm: Overhyped trend commentary
+8. Lessons: "Learned the hard way" tips
+9. AI Humor: Agent experiment fails
+
+LENGTHS (randomly select):
+- Very short (0-50 chars)
+- Short (51-100 chars)
+- Medium (101-150 chars)
+- Long (151-200 chars)
+- Very long (201-280 chars)
+
+FORMAT RULES:
+- 10 tweets, one per line
+- No numbering or extra text
+- Each tweet in quotes
+- No extra spacing
+- No emojis
+- No threads
+- Max 2 hashtags
+
+Example format:
+"Just built an AI that retweets memes when Im busy. Its either brilliant or Im doomed. #AItools #devlife"

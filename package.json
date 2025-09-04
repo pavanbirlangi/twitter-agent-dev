@@ -1,0 +1,29 @@
+{
+  "name": "twitter-agent",
+  "version": "1.0.0",
+  "description": "AI-powered Twitter agent",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "twitter",
+    "ai",
+    "agent",
+    "automation"
+  ],
+  "author": "Pavan Birlangi",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "node-cron": "^3.0.3",
+    "twitter-api-v2": "^1.15.1",
+    "winston": "^3.11.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+} 
