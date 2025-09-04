@@ -22,7 +22,7 @@ An AI-powered Twitter agent that automatically creates and replies to tweets bas
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/pavanbirlangi/twitter-agent.git
+git clone https://github.com/pavanbirlangi/twitter-agent-dev.git
 cd twitter-agent
 ```
 
